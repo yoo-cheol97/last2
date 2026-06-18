@@ -3,3 +3,12 @@
 *.class
 .classpath
 .settings
+
+# Prometheus
+prometheus-3.5.3.windows-amd64/
+
+# Loki
+loki/
+
+# 로그 파일
+*.log
